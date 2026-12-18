@@ -61,3 +61,8 @@ if [[ -x "$(command -v dscl)" ]]; then
               sort -f )
     }
 fi
+if [[ -x "$(command -v mise)" ]]; then
+    eval "$(mise activate zsh)"
+fi
+
+
